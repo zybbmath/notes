@@ -1,0 +1,26 @@
+\contentsline {section}{\numberline {1.}预备知识}{2}{section.1}%
+\contentsline {subsection}{\numberline {1.1}引言}{2}{subsection.1.1}%
+\contentsline {subsection}{\numberline {1.2}代数数域的代数整数环}{4}{subsection.1.2}%
+\contentsline {subsection}{\numberline {1.3}Hilbert分歧理论}{4}{subsection.1.3}%
+\contentsline {subsection}{\numberline {1.4}群上同调}{6}{subsection.1.4}%
+\contentsline {section}{\numberline {2.}椭圆曲线的几何}{7}{section.2}%
+\contentsline {subsection}{\numberline {2.1}形式不变量}{7}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}同源与对偶同源}{9}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Tate模与同源群的结构}{12}{subsection.2.3}%
+\contentsline {section}{\numberline {3.}有限域上的椭圆曲线}{16}{section.3}%
+\contentsline {subsection}{\numberline {3.1}$\mathbb {F}_q$点与Hasse估计}{16}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Weil猜想}{17}{subsection.3.2}%
+\contentsline {section}{\numberline {4.}局部域上的椭圆曲线}{19}{section.4}%
+\contentsline {subsection}{\numberline {4.1}椭圆曲线的约化}{20}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}有限阶点的性质}{21}{subsection.4.2}%
+\contentsline {subsection}{\numberline {4.3}Néron--Ogg--Shafarevich判据}{22}{subsection.4.3}%
+\contentsline {section}{\numberline {5.}整体域上的椭圆曲线}{25}{section.5}%
+\contentsline {subsection}{\numberline {5.1}弱Mordell--Weil定理}{25}{subsection.5.1}%
+\contentsline {subsubsection}{\numberline {5.1.1}Kummer配对}{25}{subsubsection.5.1.1}%
+\contentsline {subsubsection}{\numberline {5.1.2}齐性空间与Shafarevich群}{30}{subsubsection.5.1.2}%
+\contentsline {subsection}{\numberline {5.2}有理数域上的Mordell--Weil定理}{34}{subsection.5.2}%
+\contentsline {subsection}{\numberline {5.3}高度理论}{38}{subsection.5.3}%
+\contentsline {section}{\numberline {6.}经费使用情况}{45}{section.6}%
+\contentsline {section}{\numberline {7.}问题、体会与收获}{45}{section.7}%
+\contentsline {section}{\numberline {8.}致谢}{46}{section.8}%
+\contentsline {section}{参考文献}{46}{section.8}%
