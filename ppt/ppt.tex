@@ -1,0 +1,334 @@
+\documentclass[12pt]{beamer}
+\usepackage{ctex}
+\usepackage{tikz}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{physics}
+\usepackage{latexsym}   
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\DeclareMathOperator{\rg}{rk}
+\renewcommand{\sp}{\mathrm{sp}}
+\DeclareMathOperator{\com}{com}
+\DeclareMathOperator{\Hom}{Hom}
+\DeclareMathOperator{\Dim}{dim}
+\DeclareMathOperator{\Max}{max}
+\DeclareMathOperator{\Div}{Div}
+\DeclareMathOperator{\Deg}{deg}
+\DeclareMathOperator{\diag}{diag}
+\DeclareMathOperator{\End}{End}
+\DeclareMathOperator{\Aut}{Aut}
+\DeclareMathOperator{\Spec}{Spec}
+\DeclareMathOperator{\Log}{log}
+\DeclareMathOperator{\Ord}{ord}
+\DeclareMathOperator{\Gal}{Gal}
+\DeclareMathOperator{\im}{Im}
+\DeclareMathOperator{\Pic}{Pic}
+\DeclareMathOperator{\Span}{Span}
+\renewcommand{\tr}{\mathrm{tr}}
+\DeclareMathOperator{\coker}{coker}
+\DeclareMathOperator{\coim}{coim}
+\DeclareMathOperator{\Vect}{Vect}
+\DeclareMathOperator{\GL}{GL}
+\DeclareMathOperator{\Card}{Card}
+\DeclareMathOperator{\Sp}{Sp}
+\newcommand{\Q}{\mathbb{Q}}
+\renewcommand{\a}{\mathbf{a}}
+\renewcommand{\b}{\mathbf{b}}
+\renewcommand{\c}{\mathbf{c}}
+\renewcommand{\d}{\mathbf{d}}
+\newcommand{\e}{\mathbf{e}}
+\newcommand{\f}{\mathbf{f}}
+\newcommand{\g}{\mathbf{g}}
+\newcommand{\h}{\mathbf{h}}
+\newcommand{\m}{\mathbf{m}}
+\renewcommand{\o}{\mathbf{o}}
+\newcommand{\p}{\mathbf{p}}
+\newcommand{\q}{\mathbf{q}}
+\renewcommand{\r}{\mathbf{r}}
+\newcommand{\s}{\mathbf{s}}
+\renewcommand{\t}{\mathbf{t}}
+\renewcommand{\u}{\mathbf{u}}
+\renewcommand{\v}{\mathbf{v}}
+\newcommand{\w}{\mathbf{w}}
+\newcommand{\x}{\mathbf{x}}
+\newcommand{\y}{\mathbf{y}}
+\newcommand{\z}{\mathbf{z}}
+\newcommand{\A}{\mathbf{A}}
+\newcommand{\B}{\mathbf{B}}
+\newcommand{\N}{\mathbf{N}}
+\renewcommand{\L}{\mathbf{L}}
+\newcommand{\R}{\mathbf{R}}
+\newcommand{\inner}[1]{\langle#1\rangle}
+\newcommand{\song}{\CJKfamily{song}}
+\fontsize{12pt}{18pt}\selectfont
+\renewcommand\arraystretch{1.5}
+\newtheorem{thm}{定理}[subsection]
+\newtheorem{defi}{定义}[subsection]
+\newtheorem{lem}{引理}[section]
+\newtheorem{pro}{命题}[section]
+\usetheme{Madrid}
+\title{阿贝尔簇上的有理点分布}
+\author{周钰博}
+
+\AtBeginSection[]
+{
+  \begin{frame}
+    \frametitle{Table of Contents}
+    \tableofcontents[currentsection]
+  \end{frame}
+}
+\begin{document}
+
+  \begin{frame}
+    \maketitle
+  \end{frame}
+  \begin{frame}
+    \frametitle{Table of Contents}
+    \tableofcontents
+    \end{frame}
+  \section{椭圆曲线的几何}
+  \begin{frame}
+    \begin{center}
+      \includegraphics[width=0.5\textwidth]{picture/associative}
+      
+      $ E/\mathbb{K}:y^2 = ax^3 + bx^2 + cx + d$
+    \end{center}
+    \begin{enumerate}
+      \item[(1)] 群中的幺元定义为无穷远点$\mathcal{O}$。
+      \item[(2)] 群中的元素满足结合律，即：$(P+Q)+R=P+(Q+R)$。
+      \item[(3)] 对于$\forall\;P\in E(K)$ ,其逆$-P$ 存在且为$P$关于$x$轴的对称点。
+    \end{enumerate}
+  \end{frame}
+
+  \begin{frame}
+
+\begin{block}{椭圆曲线}
+
+  设$K$是一个域, 则$K$上的椭圆曲线$E$是一个二元对$(E(K),\mathcal{O})$，其中：
+  \begin{itemize}
+      \item $E$是亏格为$1$的$1$维光滑$K$-射影簇。
+      \item $\mathcal{O}\in E(K)$。
+  \end{itemize}
+  $\mathcal{O}$ 之后将作为椭圆曲线群的幺元存在
+
+\end{block}
+      
+\end{frame}
+\begin{frame}
+  
+\begin{block}{定理(Weierstrass形式)}
+
+  设$E$是定义在$K$上的椭圆曲线，则存在关于x,y的方程$C$，使得映射$\psi $,对$\forall$x，y$\in E(K)$
+
+    \begin{center}
+        $\psi$:$E \rightarrow \mathbb{P}^2$，~~~$\psi$=$[x,y,1]$
+    \end{center}
+    给出了$E/K$到$C$之间的同构。其中，C具有Weierstrass形式：
+
+    \begin{center}
+        $C:Y^2+a_1XY+a_3Y=X^3+a_2X^2+a_4X+a_6$
+    \end{center}
+
+    \noindent 满足$a_1,...,a_6 \in K$且$\psi$($O$)=$[0,1,0]$。x,y称为椭圆曲线的Weierstrass坐标。
+\end{block}
+
+
+  工具:曲线版本的Riemann--Roch定理.
+  
+
+
+\end{frame}
+
+
+
+\section{Mordell--Weil定理}
+
+\begin{frame}
+
+  \begin{block}{定理2(Mordell--Weil定理)}
+ 设$K$为代数数域,且char(K)$\neq 2,3$,则椭圆曲线
+   \begin{center}
+    $E/K:y^2 = 4x^3 + g_2x + g_3$
+   \end{center}
+   关于上述群运算构成有限生成Abel群.
+    \end{block}
+    
+     有限生成Abel群结构定理: $E(K)\cong \bigoplus Z_{m_i}(m_i\in \mathbb{N})$
+
+  \begin{block}{定理3(弱Mordell--Weil定理)}
+    
+    设$E$是$K$上的椭圆曲线。则有$\# E(K)/mE(K)<\infty$
+  \end{block}  
+
+  工具:Kummer配对
+\end{frame}
+
+
+  \begin{frame}
+   
+   \begin{block}{定义(Kummer配对)}Kummer配对为双线性映射
+      \begin{center}
+          $\kappa:E(K)\times G_{\overline{K}/K} \rightarrow E[m]$.
+      \end{center}
+      对$P\in E(K)$,选取$Q\in E(\overline{K})$使得$[m]Q=P$(因为[m]:E(K)$\rightarrow $E(K)是满射),定义
+      \begin{center}
+          $\kappa(P,\sigma)=Q^{\sigma}-Q$.
+      \end{center}
+
+
+   \end{block}
+   Kummer配对诱导了同构($L=K(m^{-1}E(K))$):
+   \begin{center} 
+    $E(K)/mE(K)\times \Gal(L/K)\cong  E[m]$
+   \end{center}
+从而
+   \begin{center}
+    E(K)/mE(K)有限$\Longleftrightarrow \Gal$(L/K)有限
+   \end{center}
+
+  \end{frame}
+\begin{frame}
+ 描述域扩张$L/K$:几乎处处非分岐的,阶为m的阿贝尔扩张.
+ \begin{block}{定理}
+
+  几乎处处非分岐的,阶为m的阿贝尔扩张都是有限扩张.
+ \end{block}
+\begin{center}
+ $\begin{array}{cc}
+  \Downarrow &\\
+
+  E(K)/mE(K)\textrm{有限}&+\textrm{高度}
+ \end{array}$
+\end{center}
+\begin{center}
+  $\Downarrow $
+   
+  ~
+
+  E(K)构成有限生成的Abel群.
+\end{center}
+
+\end{frame}
+\begin{frame}
+
+  第32页我们证明了,若$C/K$为椭圆曲线$E/K$的齐性空间,则其$Picard$群$\Pic^0(C)$可以被嵌入到$E$中,这就是曲线$C$的\textbf{Jacobian簇(Jacobian variety)}.事实上,任意亏格$1$的曲线都是一些椭圆曲线的齐性空间,这说明此时抽象群$\Pic^{0}(C)$总可以被我们具体识别为一条椭圆曲线上的点.对于亏格g严格大于1的情形,$\Pic^{0}(C)$可以被维数等于g的\textbf{阿贝尔簇(Abelian variety)}所表示([4]).
+
+\end{frame}
+
+\section{Mordell--Weil群的结构}
+
+\begin{frame}
+  
+\begin{block}{定理(Merel)}
+  ~
+  
+  
+\begin{center}
+  $E(K)\cong Z^r\oplus E(K)_{tor}$
+
+  \begin{itemize}
+    \item 对挠部分的刻画：
+
+    ~~当$K=\mathbb{Q}$时, $E(K)_{tor}$同构于循环群 $\mathbb{Z}/n\mathbb{Z} (1\leqq n \leqq 12, n \neq 11) $或 $\mathbb{Z}/2\mathbb{Z} \times  \mathbb{Z}/(2n\mathbb{Z}) (1\leq  N\leq 4)$, 并且这几种情况都可能发生。而对任意给定的数域$\mathbb{K}$, $E(K)_{tor}$也只有有限种情况。
+
+    \item 对自由部分的刻画：
+    
+    ~~这是较难的部分, 至今为止还没有一个切实有效的计算方法。BSD 猜想给出了其与解析理论的联系，但至今仍是一个未解之谜。
+
+\end{itemize}
+
+\end{center}
+
+\end{block}
+
+\end{frame}
+
+\section{典范高度}
+
+
+\begin{frame}
+    \begin{block}{定理(Weil高度机器)}
+      对任意非异代数簇$V/\overline{\mathbb{Q}}$,存在映射
+    \begin{center}
+        $h_v:\Div(V)\rightarrow \{$函数$V(\overline{\mathbb{Q}})\rightarrow \mathbb{R}\}$
+    \end{center}
+    且满足
+    
+    \noindent(a)(正规性)设$H\subset P^N$为超平面$,h:P^N(\overline{\mathbb{Q}})\rightarrow \mathbb{R}$为对偶高度,则
+    \begin{center}
+        $h_{\mathbb{P}^N,H}(P)=h(P)+O(1)$,对任意$P\in V(\overline{\mathbb{Q}})$
+    \end{center}
+    
+    \noindent(b)(函数性)设$\phi:V \rightarrow V^{\prime}$为非异簇间态射$,D\in \Div(V^{\prime})$,则
+    \begin{center}
+        $h_{V,\phi^{*}D}(P)=h_{V^{\prime},D}(\phi(P))+O(1)$,对任意$P\in V(\overline{\mathbb{Q}})$
+    \end{center}
+    
+    \noindent(c)(加性)s设$D,E\in \Div(V)$,则
+    \begin{center}
+        $h_{V,D+E}(P)=h_{V,D}(P)+h_{V,E}(P)+O(1)$,对任意$P\in V(\overline{\mathbb{Q}})$
+    \end{center}
+  \end{block}
+  \end{frame}
+  \begin{frame}
+    \begin{block}
+      
+  
+    \noindent(d)(线性等价)设$D,E\in \Div(V)$且D线性等价于E,则
+    \begin{center}
+        $h_{V,D}(P)=h_{V,E}(P)+O(1)$,对任意$P\in V(\overline{\mathbb{Q}})$
+    \end{center}
+    
+    
+    
+    \noindent(e)(正定性)设$D\in \Div(V)$为正定除子,则
+    \begin{center}
+        $h_{V,D}(P)\geq O(1)$,对任意$P\in V(\overline{\mathbb{Q}})\backslash \bigcap\limits_{E\sim D,E\geq 0} \mid E \mid$.
+    \end{center}
+    
+    
+    \noindent(f)(有限性)设$D\in \Div(V)$,则对任意常数$A,B$,集合
+    \begin{center}
+        $S=\{P\in V(\overline{\mathbb{Q}})\mid [\mathbb{Q}(P):Q]\leq A,h_{V,D}\leq B\}$
+    \end{center}
+    为有限集.
+    
+    \noindent(g)(唯一性)高度函数$h_{V,D}$在相差一个常数$O(1)$的意义下是唯一的.
+    
+\end{block}
+\end{frame}
+
+\begin{frame}
+  \begin{block}
+    
+    问题:总会相差常数$O(1)$
+  \end{block}
+
+
+\begin{block}{Néron--   Tate高度}定义椭圆曲线E/K的典范高度$\widehat{h}$为
+
+  \begin{center}
+    $
+    \begin{array}{ccll}
+      \widehat{h}:&E(\overline{K})&\longrightarrow&\mathbb{R}\\
+
+                   & P               &\longmapsto   &  \frac{1}{\deg(f)} \lim\limits_{N \to \infty}4^{-N} h_f([2^N]P)   
+
+    \end{array}$
+  \end{center}
+  
+\end{block}
+
+\begin{block}
+  
+  遗留问题:一般代数簇上的典范高？
+\end{block}
+\end{frame}
+\begin{frame}
+  \Huge{\centerline{Thank you!}}
+\end{frame}
+
+\end{document}
